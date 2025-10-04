@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | Creative Web</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
+</head>
+<body>
+  <div class="navbar">
+    <a href="register.html" class="tab-btn active">Registration Form</a>
+    <a href="index.html" class="tab-btn">Carousel</a>
+  </div>
+
+  <div id="form" class="section active-section">
+    <form id="registrationForm">
+      <h2>✨ Register Now ✨</h2>
+
+      <input type="text" id="name" placeholder="Enter Name">
+      <span class="error" id="nameError"></span>
+
+      <input type="text" id="email" placeholder="Enter Email">
+      <span class="error" id="emailError"></span>
+
+      <input type="text" id="contact" placeholder="Enter Contact Number">
+      <span class="error" id="contactError"></span>
+
+      <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+      <span class="error" id="genderError"></span>
+
+      <!-- password field -->
+<div class="password-container">
+  <input type="password" id="password" placeholder="Enter Password" />
+</div>
+<span class="error" id="passwordError"></span>
+
+<!-- confirm password -->
+<div class="password-container">
+  <input type="password" id="confirmPassword" placeholder="Confirm Password" />
+</div>
+<span class="error" id="confirmError"></span>
+
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

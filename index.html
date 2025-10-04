@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Carousel | Creative Web</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
+</head>
+<body>
+  <div class="navbar">
+    <a href="register.html" class="tab-btn">Registration Form</a>
+    <a href="index.html" class="tab-btn active">Carousel</a>
+  </div>
+
+  <div id="carousel" class="section active-section">
+    <div class="carousel-container">
+      <div class="carousel-slide" id="carouselSlide">
+        <!-- 30 Picsum images -->
+        <script>
+          for (let i = 1011; i <= 1040; i++) {
+            document.write(`<img src="https://picsum.photos/id/${i}/1920/1080" alt="img${i}">`);
+          }
+        </script>
+      </div>
+
+      <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+      <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+
+    <!-- Ratings -->
+    <div id="ratings"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
