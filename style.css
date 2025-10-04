@@ -17,7 +17,7 @@ body {
   display: flex;
   justify-content: center;
   background: rgba(203, 202, 207, 0.696);
-  padding: 20px;
+  padding: 10px;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -27,9 +27,9 @@ body {
   text-decoration: none;
   background: none;
   color: rgba(235, 48, 10, 0.863);
-  font-size: 30px;
+  font-size: 15px;
   padding: 15px 200px;
-  margin: 010px;
+  margin: 4px;
   font-weight: bold;
   transition: 0.3s;
   letter-spacing: 1px;
@@ -89,7 +89,7 @@ form input, form select {
   margin: 10px 0;
   border: none;
   border-radius: 10px;
-  font-size:20px;
+  font-size:16px;
   outline: none;
   transition: 0.3s;
 }
